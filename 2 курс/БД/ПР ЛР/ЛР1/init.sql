@@ -96,3 +96,11 @@ CREATE TABLE user_settings (
 --CHECK chk_email ~ ''
 -- CHECK chk_phone ~ '8\d{10}', -- Russian phones only
 -- LATER
+
+
+ALTER TABLE projects RENAME TO files;
+
+ALTER TABLE
+    files
+ADD COLUMN 
+    description VARCHAR(255) DEFAULT NULL;
