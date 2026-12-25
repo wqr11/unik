@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ООП")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14814b115740de3db7ee392c8a58367a645ef07c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42e17b374f667eae71ada22e302455c8d844f401")]
 [assembly: System.Reflection.AssemblyProductAttribute("ООП")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ООП")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
