@@ -20,12 +20,14 @@
       "outputPath": "C:\\Users\\wqr\\Desktop\\УНИК\\2 курс\\ООП\\Лаб.2 Кондратьев Дмитрий ТРИС-1-25\\2\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\wqr\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\wqr\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Лаб.9 Кондратьев Дмитрий ТРИС-1-25")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c319a735d2e95db2354669d36d8885d3f6def64")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07017b75053f0f09c4912e0b9cf73ec804f40656")]
 [assembly: System.Reflection.AssemblyProductAttribute("Лаб.9 Кондратьев Дмитрий ТРИС-1-25")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Лаб.9 Кондратьев Дмитрий ТРИС-1-25")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
