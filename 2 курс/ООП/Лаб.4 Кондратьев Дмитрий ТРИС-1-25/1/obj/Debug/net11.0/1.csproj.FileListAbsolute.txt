@@ -1,0 +1,17 @@
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\bin\Debug\net11.0\1.exe
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\bin\Debug\net11.0\1.deps.json
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\bin\Debug\net11.0\1.runtimeconfig.json
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\bin\Debug\net11.0\1.runtimeconfig.dev.json
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\bin\Debug\net11.0\1.dll
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\bin\Debug\net11.0\1.pdb
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.AssemblyInfoInputs.cache
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.AssemblyInfo.cs
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.csproj.CoreCompileInputs.cache
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.sourcelink.json
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.dll
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\refint\1.dll
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.pdb
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.genruntimeconfig.cache
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\ref\1.dll
+C:\Users\wqr\Desktop\УНИК\2 курс\ООП\Лаб.4 Кондратьев Дмитрий ТРИС-1-25\1\obj\Debug\net11.0\1.csproj.Up2Date
